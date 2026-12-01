@@ -1,6 +1,6 @@
 # manual-2-anos-ia
 
-[![Manual da IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/)
+[![Manual da IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -82,8 +82,8 @@ Os dados ficam em `~/.manual-ia/` (mude com `MANUAL_IA_DADOS=/outra/pasta` ou `-
 ## Complemento
 
 Kit prático (14 dias, IA offline, segurança de contas, avaliar seu trabalho com IA):
-**[sobreviver-ia](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/)**.
+**[sobreviver-ia](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/index.html)**.
 
 ---
 
-Conteúdo aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia)** · Licença MIT.
+Conteúdo aberto e gratuito do **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/index.html)** · Licença MIT.
