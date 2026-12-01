@@ -1,6 +1,6 @@
 # manual-2-anos-ia
 
-[![AI Manual](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![AI Manual](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This is a short manual for people who feel anxious about artificial intelligence
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/en/**
 
 ## 🎬 Videos
 
@@ -66,7 +66,7 @@ guia/                    landing page + guide (PT, en/, es/) on GitHub Pages
 ## Run the tools
 
 ```bash
-git clone https://github.com/linnoff88-dev/manual-2-anos-ia && cd manual-2-anos-ia
+git clone https://github.com/linnoff88-dev/arckhe-manual-2-anos-ia && cd manual-2-anos-ia
 python3 -m unittest                     # 16 tests, should pass
 cd ferramentas
 python3 janela.py add "headline" --campo seguranca
@@ -82,7 +82,7 @@ Data is stored in `~/.manual-ia/` (change it with `MANUAL_IA_DADOS=/outra/pasta`
 ## Companion resource
 
 Practical kit (14 days, offline AI, account security, evaluating your work with AI):
-**[sobreviver-ia](https://linnoff88-dev.github.io/arckhe-/guia/en/)**.
+**[sobreviver-ia](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/en/)**.
 
 ---
 

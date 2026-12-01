@@ -1,7 +1,7 @@
 # CLAUDE.md — manual-2-anos-ia
 
 Manual de 4 passos para lidar com a ansiedade de IA + 5 ferramentas Python locais + como montar o seu manual.
-Guia: https://linnoff88-dev.github.io/arckhe-/guia/ (PT, en/, es/).
+Guia: https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/ (PT, en/, es/).
 
 ## Regras do projeto
 

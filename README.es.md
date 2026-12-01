@@ -1,6 +1,6 @@
 # manual-2-anos-ia
 
-[![Manual da IA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Manual da IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Este es un manual breve para quienes sienten ansiedad ante las noticias sobre in
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/es/**
 
 ## 🎬 Videos
 
@@ -66,7 +66,7 @@ guia/                    landing + guía (PT, en/, es/) en GitHub Pages
 ## Ejecutar las herramientas
 
 ```bash
-git clone https://github.com/linnoff88-dev/manual-2-anos-ia && cd manual-2-anos-ia
+git clone https://github.com/linnoff88-dev/arckhe-manual-2-anos-ia && cd manual-2-anos-ia
 python3 -m unittest                     # 16 pruebas, debe dar OK
 cd ferramentas
 python3 janela.py add "manchete" --campo seguranca
@@ -82,7 +82,7 @@ Los datos quedan en `~/.manual-ia/` (cámbialo con `MANUAL_IA_DADOS=/outra/pasta
 ## Complemento
 
 Kit práctico (14 días, IA sin conexión, seguridad de cuentas, evaluación de tu trabajo con IA):
-**[sobreviver-ia](https://linnoff88-dev.github.io/arckhe-/guia/es/)**.
+**[sobreviver-ia](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/es/)**.
 
 ---
 
