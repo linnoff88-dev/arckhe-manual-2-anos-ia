@@ -86,4 +86,4 @@ Practical kit (14 days, offline AI, account security, evaluating your work with 
 
 ---
 
-Open and free content from **[ARCKHÉ AI](https://ARCKHÉ AI)** · MIT License.
+Open and free content from **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)** · MIT License.

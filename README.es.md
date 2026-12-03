@@ -86,4 +86,4 @@ Kit práctico (14 días, IA sin conexión, seguridad de cuentas, evaluación de 
 
 ---
 
-Contenido abierto y gratuito de **[ARCKHÉ AI](https://ARCKHÉ AI)** · Licencia MIT.
+Contenido abierto y gratuito de **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)** · Licencia MIT.
