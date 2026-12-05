@@ -1,6 +1,6 @@
 # manual-2-anos-ia
 
-[![AI Manual](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/en/)
+[![AI Manual](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/)](https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
