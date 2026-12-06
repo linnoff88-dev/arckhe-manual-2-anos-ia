@@ -60,7 +60,7 @@ guia/                    landing + guia (PT, en/, es/) no GitHub Pages
 | 8 | Traduzir guia e README para EN/ES | `arckhe-traduz` (tradutor central) | ⚙️ |
 | 9 | Revisor independente | agente novo com a lista fixa | 🤖 |
 | 10 | Publicar o repo e o Pages | `git push` (Pages via GitHub Actions) | ⚙️ |
-| 11 | Portal https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia + arckhebuscas + PRO | skill `atualiza-portal` | 🤖 |
+| 11 | Portal https://linnoff88-dev.github.io/arckhe-manual-2-anos-ia/ + arckhebuscas + PRO | skill `atualiza-portal` | 🤖 |
 | 12 | Vídeos explicativos 16:9 e 9:16 do mesmo tema | explicavideos + estúdio HeyGen (outra sessão) | 🤖 + 🧠 aprova |
 
 ## Rodar as ferramentas
